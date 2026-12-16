@@ -23,7 +23,7 @@ const giveaway = new GiveawayManager();
 
 const command: SlashCommand = {
     command: new SlashCommandBuilder()
-        .setName("gcreate")
+        .setName("gw")
         .setDescription("Create a giveaway")
         .addStringOption((option) =>
             option
