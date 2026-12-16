@@ -1,0 +1,15 @@
+
+[package]
+name = "giveaway-bot"
+version = "1.0.0"
+
+[dependencies]
+node = "24"
+npm = "11"
+bash = "*"
+
+[build]
+command = "npm run build"
+
+[run]
+command = "npm start"
