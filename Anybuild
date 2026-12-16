@@ -1,15 +1,18 @@
 
-[package]
-name = "giveaway-bot"
-version = "1.0.0"
+load("//anybuild/tools:node.bzl", "node_build", "node_config", "node_serve")
 
-[dependencies]
-node = "24"
-npm = "11"
-bash = "*"
+config = node_config(
+    schema = 1,
+    node_version = "24",
+    commands = {
+        "start": "npm start",
+    },
+)
 
-[build]
-command = "npm install && npm run build"
+build = node_build(config)
 
-[run]
-command = "npm start"
+node_serve(
+    config,
+    build,
+    name = "giveaway-bot",
+)
