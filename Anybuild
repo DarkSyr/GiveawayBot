@@ -9,7 +9,7 @@ npm = "11"
 bash = "*"
 
 [build]
-command = "npm run build"
+command = "npm install && npm run build"
 
 [run]
 command = "npm start"
