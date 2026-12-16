@@ -9,12 +9,16 @@
     },
     "author": "ResyncedDesign",
     "license": "GNU",
+    "overrides": {
+      "discord-api-types": "0.37.114"
+    }
     "dependencies": {
         "better-sqlite3": "^11.7.0",
         "chalk": "^4.1.2",
         "discord.js": "14.16.3",
         "dotenv": "^16.0.2",
         "figlet": "^1.8.0"
+        "typescript": "^5.9.3"
     },
     "devDependencies": {
         "@types/better-sqlite3": "^7.6.12",
