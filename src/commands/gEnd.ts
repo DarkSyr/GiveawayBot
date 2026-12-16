@@ -19,7 +19,7 @@ import GiveawayManager from "../database/gwManager";
 
 const command: SlashCommand = {
     command: new SlashCommandBuilder()
-        .setName("gend")
+        .setName("gwe")
         .setDescription("End a giveaway early")
         .addStringOption((option) =>
             option
