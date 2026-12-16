@@ -4,6 +4,8 @@ load("//anybuild/tools:node.bzl", "node_build", "node_config", "node_serve")
 config = node_config(
     schema = 1,
     node_version = "24",
+    node_package_manager = "npm",
+    node_build_command = "npm run build",
     commands = {
         "start": "npm start",
     },
@@ -11,8 +13,4 @@ config = node_config(
 
 build = node_build(config)
 
-node_serve(
-    config,
-    build,
-    name = "giveaway-bot",
-)
+node_serve(config, build, name = "giveaway-bot")
