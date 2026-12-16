@@ -13,7 +13,7 @@ const guild = new GuildManager();
 
 const command: SlashCommand = {
     command: new SlashCommandBuilder()
-        .setName("gconfig")
+        .setName("gwcfg")
         .setDescription("Edit/View the guild config")
         .addBooleanOption((option) =>
             option.setName("everyone").setDescription("Toggle everyone ping")
