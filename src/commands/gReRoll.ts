@@ -11,7 +11,7 @@ import GiveawayManager from "../database/gwManager";
 
 const command: SlashCommand = {
     command: new SlashCommandBuilder()
-        .setName("greroll")
+        .setName("gwrr")
         .setDescription("Reroll an Ended Giveaway")
         .addStringOption((option) =>
             option
