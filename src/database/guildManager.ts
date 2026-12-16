@@ -12,9 +12,9 @@ export default class GuildManager extends DatabaseManager {
     private sql: string = `
         CREATE TABLE IF NOT EXISTS guilds (
             guildId BIGINT PRIMARY KEY,
-            color TEXT DEFAULT "#ff8e4d",
+            color TEXT DEFAULT "#FF0055",
             everyonePing BOOLEAN DEFAULT 0,
-            emoji TEXT DEFAULT "🎊"
+            emoji TEXT DEFAULT "⚝"
         )
     `;
 
